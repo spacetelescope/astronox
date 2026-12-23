@@ -1,0 +1,24 @@
+{
+  "template": "https://github.com/spacetelescope/stsci-package-template.git",
+  "commit": "3f11d69142386fa613d8be86e7734b6db900ade0",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "astronox",
+      "package_name": "astronox",
+      "repository_url": "https://github.com/spacetelescope/astronox",
+      "git_username": "WilliamJamieson",
+      "project_description": "Opinionated nox configuration for astronomy packages",
+      "manage_changelog_with_towncrier": true,
+      "publish_docs_to": "readthedocs.io",
+      "task_runner": "nox",
+      "python_version": ">=3.12",
+      "python_c_extensions": false,
+      "python_build_backend": "hatchling",
+      "crds_observatory": "none",
+      "_template": "https://github.com/spacetelescope/stsci-package-template.git",
+      "_commit": "3f11d69142386fa613d8be86e7734b6db900ade0"
+    }
+  },
+  "directory": "python-package"
+}
